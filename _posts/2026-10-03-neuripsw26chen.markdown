@@ -6,9 +6,9 @@ image: /images/neuripsw26chen.png
 categories: research
 author: "Andreas Ziegler"
 authors: "Mei Chen, Gordon Stein, <strong>Andreas Ziegler</strong>"
-venue: "NeurIPS Workshop on Mathematical Reasoning and AI (MATH-AI)"
+venue: "NeurIPS Workshop on Mathematical Reasoning and AI (NeurIPSW)"
 cite: /cites/neuripsw26chen.bib
-arxiv: https://openreview.net/forum?id=fm0ZShvWxL
+pdf: https://openreview.net/forum?id=fm0ZShvWxL
 poster:
 code:
 website:
